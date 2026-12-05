@@ -34,6 +34,31 @@ function App() {
             <Route path="/admin-reviews" element={<AdminReviews />} />
           </Routes>
         </main>
+        {/* Floating WhatsApp Button */}
+<a
+  href="https://wa.me/2348107471384?text=Hello%20Yommy%20Tech%2C%20I%20need%20your%20service"
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{
+    position: "fixed",
+    bottom: "20px",
+    right: "20px",
+    backgroundColor: "#25D366",
+    color: "white",
+    width: "60px",
+    height: "60px",
+    borderRadius: "50%",
+    display: "flex",
+    alignItems: "center",
+    justifyContent: "center",
+    fontSize: "30px",
+    boxShadow: "0 4px 12px rgba(0,0,0,0.3)",
+    zIndex: 9999,
+    textDecoration: "none",
+  }}
+>
+  💬
+</a>
       </Router>
     </Provider>
   );
