@@ -12,15 +12,16 @@ const Home: React.FC = () => (
   <Container maxWidth="lg">
     {/* Welcome Section */}
     <Box sx={{ textAlign: 'center', mt: 4, mb: 4 }}>
-      <Typography 
-        variant="h2" 
-        align="center" 
-        gutterBottom 
-        sx={{ 
-          color: 'primary.main',  // Gray from theme
-          fontWeight: 300 
-        }}
-      >
+      <Typography
+  variant="h4"
+  align="center"
+  gutterBottom
+  sx={{
+    color: 'primary.main',
+    fontWeight: 400,
+    fontSize: '2rem'
+  }}
+>
         Welcome to Yommy-Tech Innovations
       </Typography>
       <Typography 
